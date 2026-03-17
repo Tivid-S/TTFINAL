@@ -1,0 +1,62 @@
+.info{
+  min-height: 500px;
+  background-color: #FFCF99;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 10px;
+  
+  
+}
+
+.contant{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 500px;
+  padding: 0 10%;
+  gap: 30px;
+}
+
+.contant0{
+  background-image: url("../IMG/infos/pexels-thelazyartist-1342609.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 50px 10%;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  
+}
+.contant1{
+  background-color: rgb(236, 238, 190);
+  flex: 0 0 45%;
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.contant2{
+  background-color: rgb(236, 238, 190);
+  flex: 0 0 45%;
+  box-sizing: border-box;
+  align-self: stretch;
+}
+
+.contant1, .contant2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 20px;
+  text-align: center;
+}
+
+
+.info>h2{
+  margin-top: 30px;
+  width: 100%;
+  text-align: center;
+
+}
